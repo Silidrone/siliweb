@@ -47,22 +47,6 @@ function Home() {
                 </div>
             </section>
 
-            <section className="video-intro">
-                <div className="container">
-                    <div className="video-wrapper">
-                        <div className="video-container">
-                            <iframe
-                                title="Introduction Video"
-                                src="https://www.youtube.com/embed/ae8BijlEktg"
-                                frameBorder="0"
-                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                                allowFullScreen
-                            ></iframe>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
             <section className="about">
                 <div className="container">
                     <h2 className="section-title">About Me</h2>
@@ -70,10 +54,13 @@ function Home() {
                         <div className="about-text">
                             <p>
 
+                                I'm a software engineer, currently working at Meta on Python automation for large-scale infrastructure.
+                                <br />
+                                <br />
                                 I have 6+ YoE architecting production systems: from serverless data pipelines processing billions of records to leading multi-million euro EU-funded projects.
                                 <br />
                                 <br />
-                                I specialize in full-stack development, cloud infrastructure, and ML/AI implementation for startups and SaaS companies.
+                                Before Meta, I specialized in full-stack development, cloud infrastructure, and ML/AI implementation for startups and SaaS companies.
                                 <br />
                                 <br />
 
@@ -85,7 +72,7 @@ function Home() {
                                 I like to share my journey and knowledge through YouTube videos, blogs, streams and social media.
                                 <br />
                                 <br />
-                                Want to work together, need help with a project, or just want to connect? Feel free to contact me at <a href="mailto:silidrone@gmail.com" className="email-link">silidrone@gmail.com</a>
+                                Want to talk about any of this, or just want to connect? Feel free to contact me at <a href="mailto:muhamedcicak00@gmail.com" className="email-link">muhamedcicak00@gmail.com</a>
                             </p>
                         </div>
                     </div>

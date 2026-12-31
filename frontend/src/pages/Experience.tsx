@@ -35,12 +35,22 @@ function Experience() {
 
   const experiences = [
     {
+      id: 5,
+      title: 'Software Engineer, Python Automation',
+      company: 'Meta',
+      companyLink: 'https://www.meta.com',
+      period: 'Nov. 2026 - Present',
+      description: 'Python automation for large-scale infrastructure.',
+      achievements: [],
+      technologies: ['Python', 'Automation']
+    },
+    {
       id: 1,
       title: 'Senior Software Engineer',
       company: 'IRESI',
       companyLink: 'https://iresi.eu',
       period: 'Aug. 2024 - Jul. 2026',
-      description: 'Working on large-scale EU funded projects with researchers.',
+      description: 'Led technical direction and coordinated engineers on large-scale EU funded projects with researchers.',
       achievements: [
         'BoostMySkills – Architected and delivered an LMS/CMS platform as part of a €2.5 million EU-funded project RES4CITY, serving tens of thousands of students across multiple institutions, with distributed databases, automated deployment pipelines, and comprehensive backup systems',
         'RENEW – Built a real-time IoT data platform processing continuous sensor streams from smart home devices, implementing time-series analytics and state management for environmental monitoring'
@@ -55,11 +65,11 @@ function Experience() {
     },
     {
       id: 2,
-      title: 'Technical Lead',
+      title: 'Senior Software Engineer',
       company: 'UrbanData',
       companyLink: 'https://urbandata.biz',
-      period: 'Feb. 2024 - Present',
-      description: 'Leading technical development and client solutions, working directly with the CEO on business development.',
+      period: 'Feb. 2024 - Mar. 2026',
+      description: 'Led technical development and client solutions, working directly with the CEO on business development.',
       achievements: [
         'Architected and implemented a cloud-native infrastructure processing hundreds of GBs of data daily for user segmentation and targeted advertising',
         'Successfully onboarded a prominent DSP client through technical presentations and solution design',
@@ -78,7 +88,7 @@ function Experience() {
       achievements: [
         'I-NERGY (ADIOS) – Developed an award-winning AI platform for energy grid anomaly detection, securing 1st place among 126 international submissions with advanced machine learning models',
         'RenonBill – Created a data modeling platform processing multi-regional energy consumption data with integrated risk analysis and forecasting',
-        'ViziDrive – Rescued a struggling multi-tenant EV charging platform by optimizing SQL queries and frontend rendering, refactoring critical code paths, fixing payment system bugs, and implementing new features across all microservices'
+        'ViziDrive – Joined mid-project to improve a multi-tenant EV charging platform by optimizing SQL queries and frontend rendering, refactoring critical code paths, fixing payment system bugs, and implementing new features across all microservices'
       ],
       links: [
         { text: 'I-NERGY (ADIOS)', url: 'https://i-nergy.eu/' },
@@ -102,12 +112,12 @@ function Experience() {
   ];
 
   const skills = {
-    'AI & Data': ['PyTorch', 'PySpark', 'Pandas', 'NumPy', 'Machine Learning', 'Reinforcement Learning'],
+    'AI & Data': ['PyTorch', 'PySpark', 'Pandas', 'NumPy', 'Machine Learning', 'Reinforcement Learning', 'LLM APIs (OpenAI, Anthropic)', 'Big Data', 'Distributed Computing'],
     'Backend': ['Python', 'FastAPI', 'Django', 'Node.js', 'PHP', 'Laravel'],
     'Frontend': ['React', 'TypeScript', 'JavaScript'],
     'Databases': ['PostgreSQL', 'MySQL', 'Redis', 'MongoDB', 'DynamoDB'],
-    'Cloud & DevOps': ['AWS', 'Docker', 'CI/CD', 'Infrastructure as Code'],
-    'Other': ['IoT', 'MQTT', 'EMQX', 'Microservices', 'TDD', 'Git', 'Linux', 'C++', 'Open edX']
+    'Cloud & DevOps': ['AWS', 'Docker', 'Kubernetes', 'Terraform', 'CI/CD', 'Infrastructure as Code', 'Grafana'],
+    'Other': ['IoT', 'MQTT', 'EMQX', 'Microservices', 'TDD', 'pytest', 'Git', 'Linux', 'C++', 'Open edX']
   };
 
   return (
@@ -124,7 +134,7 @@ function Experience() {
           <div className="timeline">
             {experiences.map((exp, _) => (
               <div key={exp.id} className="timeline-item">
-                <div className="timeline-marker"></div>
+                <div className={`timeline-marker ${exp.period.endsWith('Present') ? 'current' : ''}`}></div>
                 <div className="timeline-content">
                   <div className="experience-header-info">
                     <h3 className="experience-title">{exp.title}</h3>

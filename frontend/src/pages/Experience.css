@@ -52,19 +52,21 @@
   width: 18px;
   height: 18px;
   border-radius: 50%;
-  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  background: transparent;
   border: 3px solid var(--bg-primary);
   box-shadow: 0 0 0 3px var(--primary-color), 0 0 15px rgba(93, 217, 196, 0.6);
   z-index: 1;
 }
 
+.timeline-marker.current {
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+}
+
 .timeline-item:nth-child(3n) .timeline-marker {
-  background: linear-gradient(135deg, var(--accent-teal), var(--accent-aqua));
   box-shadow: 0 0 0 3px var(--accent-teal), 0 0 15px rgba(78, 205, 196, 0.6);
 }
 
 .timeline-item:nth-child(4n) .timeline-marker {
-  background: linear-gradient(135deg, var(--accent-teal), var(--accent-aqua));
   box-shadow: 0 0 0 3px var(--accent-teal), 0 0 15px rgba(78, 205, 196, 0.6);
 }
 
